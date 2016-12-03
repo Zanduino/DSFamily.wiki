@@ -12,3 +12,6 @@
 [DeviceStartConvert()](https://github.com/SV-Zanshin/DSFamily/wiki/DeviceStartConvert())  
 [GetDeviceResolution()](https://github.com/SV-Zanshin/DSFamily/wiki/GetDeviceResolution())  
 [SetDeviceResolution()](https://github.com/SV-Zanshin/DSFamily/wiki/SetDeviceResolution())  
+[Calibrate()](https://github.com/SV-Zanshin/DSFamily/wiki/Calibrate())  
+[GetDeviceCalibration()](https://github.com/SV-Zanshin/DSFamily/wiki/GetDeviceCalibration())  
+[SetDeviceCalibration()](https://github.com/SV-Zanshin/DSFamily/wiki/SetDeviceCalibration())  
