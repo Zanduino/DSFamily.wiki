@@ -1,6 +1,6 @@
-## DeviceStartConvert([DeviceIndex]);
+## DeviceStartConvert([DeviceIndex][,WaitSwitch]);
 
-This function will initiate a conversion (temperature measurement) on all DS-Family devices found if no parameter is specified, otherwise the conversion is started for only the device specified in _DeviceIndex_.
+This function will initiate a conversion (temperature measurement) on all DS-Family devices found if no parameters are  specified, otherwise the conversion is started for only the device specified in _DeviceIndex_. If the optional _WaitSwitch_ is set to "true", the function call will not return until the conversion is complete.
 
 When one or more parasite devices are present, any subsequent 1-Wire operations that come in before the number of milliseconds specified in public variable [ConversionMillis](https://github.com/SV-Zanshin/DSFamily/wiki/ConversionMillis) have passed after the _DeviceStart_Convert()_ call will be delayed so that the conversion(s) can finish.
 
