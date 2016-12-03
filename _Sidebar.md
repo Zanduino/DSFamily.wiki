@@ -7,4 +7,4 @@
 
 ## Public Functions
 [Class Instantiation](https://github.com/SV-Zanshin/DSFamily/wiki/Class-Instantiation)  
-[ScanForDevices](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices())  
+[ScanForDevices()](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices())  
