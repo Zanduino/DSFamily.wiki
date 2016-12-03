@@ -15,3 +15,5 @@
 [Calibrate()](https://github.com/SV-Zanshin/DSFamily/wiki/Calibrate())  
 [GetDeviceCalibration()](https://github.com/SV-Zanshin/DSFamily/wiki/GetDeviceCalibration())  
 [SetDeviceCalibration()](https://github.com/SV-Zanshin/DSFamily/wiki/SetDeviceCalibration())  
+[GetDeviceROM()](https://github.com/SV-Zanshin/DSFamily/wiki/GetDeviceROM())  
+[crc8()](https://github.com/SV-Zanshin/DSFamily/wiki/crc8())  
