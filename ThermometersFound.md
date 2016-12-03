@@ -1,6 +1,6 @@
 ## ThermometersFound
 
-This public variable is set to the number of devices discovered during the ScanForDevices() call and is undefined before the call. It may not be modified.
+This public variable is set to the number of devices discovered during the [ScanForDevices()](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices()) call and is undefined before the call. It may not be modified.
 
 ***
 
