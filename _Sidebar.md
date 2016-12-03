@@ -8,6 +8,7 @@
 ## Public Functions
 [Class Instantiation](https://github.com/SV-Zanshin/DSFamily/wiki/Class-Instantiation)  
 [ScanForDevices()](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices())  
+[ReadDeviceTemp()](https://github.com/SV-Zanshin/DSFamily/wiki/ReadDeviceTemp())  
 [DeviceStartConvert()](https://github.com/SV-Zanshin/DSFamily/wiki/DeviceStartConvert())  
 [GetDeviceResolution()](https://github.com/SV-Zanshin/DSFamily/wiki/GetDeviceResolution())  
 [SetDeviceResolution()](https://github.com/SV-Zanshin/DSFamily/wiki/SetDeviceResolution())  
