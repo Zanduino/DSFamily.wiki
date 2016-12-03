@@ -10,5 +10,5 @@ Each DS-Family device has an 8-Byte unique identifier, and device commands (read
 
 ### Example:
 
-    const uint8_t ONE_WIRE_PIN = 8; // 1-Wire microLAN pin
-    DSFamily ds(ONE_WIRE_PIN,128);  // Reserve 128 bytes of EEPROM
+    const uint8_t ONE_WIRE_PIN = 8;       // 1-Wire microLAN pin
+    DSFamily_Class ds(ONE_WIRE_PIN,128);  // Reserve 128 bytes of EEPROM
