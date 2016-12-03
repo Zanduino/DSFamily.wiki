@@ -19,4 +19,5 @@
 [crc8()](https://github.com/SV-Zanshin/DSFamily/wiki/crc8())  
 [MinTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/MinTemperature())   
 [MaxTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/MaxTemperature())   
+[AvgTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/AvgTemperature())   
 [StdDevTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/StdDevTemperature())   
