@@ -1,4 +1,4 @@
-## Calibrate([iterations])
+## Calibrate([iterations][,CalibrationTemperature)
 
 While each thermometer at maximum 12 bit resolution can detect changes of 0.0625°C, it is only accurate to "±0.5°C Accuracy from -10°C to +85°C" according to the datasheets. Several DS-Family devices that are at the same temperature will have a potential temperature spread of 1°C although they should read the same.
 
@@ -9,6 +9,9 @@ This calibration offset is stored in persistent user bytes 1 & 2.  These bytes c
 Since each conversion can take up to 750ms, the default 30 iteration loop will take over 20 seconds to complete. The total time taken is independent of the number of thermometers on the 1-Wire microLAN and depends solely on the number of iterations. The devices are all set to maximum precision as part of the calibration process.
 
 By default the calibration values, when set, are automatically applied to readings via [ReadDeviceTemp()](https://github.com/SV-Zanshin/DSFamily/wiki/ReadDeviceTemp()) although an optional parameter in that function call allows the raw value to be read.
+
+The second parameter, _CalibrationTemperature_ allows setting all the thermometers to read the same calibrated temperature. This value is passed in as hectoCelsius, so a value of 18.56°C needs to be multiplied and passed in as an integer "1856".
+
 
 The library includes an example calibration program which also shows the standard deviation values before and after calibration.
 ***
