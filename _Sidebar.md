@@ -1,12 +1,8 @@
 ## Overview
 [Overview](https://github.com/SV-Zanshin/DSFamily/wiki)  
-## Public Variables
-[ThermometersFound](https://github.com/SV-Zanshin/DSFamily/wiki/ThermometersFound)  
-[Parasitic](https://github.com/SV-Zanshin/DSFamily/wiki/Parasitic)  
-[ConversionMillis](https://github.com/SV-Zanshin/DSFamily/wiki/ConversionMillis)
-
-## Public Functions
+[Installation](https://github.com/SV-Zanshin/DSFamily/wiki/Installation)  
 [Class Instantiation](https://github.com/SV-Zanshin/DSFamily/wiki/Class-Instantiation)  
+## Public Functions
 [ScanForDevices()](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices())  
 [ReadDeviceTemp()](https://github.com/SV-Zanshin/DSFamily/wiki/ReadDeviceTemp())  
 [DeviceStartConvert()](https://github.com/SV-Zanshin/DSFamily/wiki/DeviceStartConvert())  
@@ -21,3 +17,7 @@
 [MaxTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/MaxTemperature())   
 [AvgTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/AvgTemperature())   
 [StdDevTemperature()](https://github.com/SV-Zanshin/DSFamily/wiki/StdDevTemperature())   
+## Public Variables
+[ThermometersFound](https://github.com/SV-Zanshin/DSFamily/wiki/ThermometersFound)  
+[Parasitic](https://github.com/SV-Zanshin/DSFamily/wiki/Parasitic)  
+[ConversionMillis](https://github.com/SV-Zanshin/DSFamily/wiki/ConversionMillis)
