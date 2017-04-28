@@ -3,7 +3,7 @@
 attached devices is not known at design time. Each 1-Wire device has a unique 8 Byte ROM code which is used to address the device, so keeping 16 device addresses in memory can use a significant amount of available
 RAM. This library uses the available Atmel EEPROM memory to store the 8-Byte addresses and reference to the devices is done via an integer index rather than device number.
 
-##Supported Devices
+## Supported Devices
 The following Maxim Integrated DS-Family 1-Wire thermometers are supported:
 
 <table>
