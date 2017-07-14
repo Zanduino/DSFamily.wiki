@@ -21,3 +21,6 @@
 [ThermometersFound](https://github.com/SV-Zanshin/DSFamily/wiki/ThermometersFound)  
 [Parasitic](https://github.com/SV-Zanshin/DSFamily/wiki/Parasitic)  
 [ConversionMillis](https://github.com/SV-Zanshin/DSFamily/wiki/ConversionMillis)
+## Example Programs
+[General](https://github.com/SV-Zanshin/DSFamily/wiki/General)  
+[Calibration](https://github.com/SV-Zanshin/DSFamily/wiki/Calibration)  
