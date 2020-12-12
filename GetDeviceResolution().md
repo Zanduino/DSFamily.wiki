@@ -1,6 +1,6 @@
 ## GetDeviceResolution(DeviceIndex);
 
-This function return the bits of resolution (9, 10, 11 or 12) set for _DeviceIndex_. This will return a 0 for invalid device numbers and is set during the call to [ScanForDevices()](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices()).
+This function return the bits of resolution (9, 10, 11 or 12) set for _DeviceIndex_. This will return a 0 for invalid device numbers and is set during the call to [ScanForDevices()](https://github.com/Zanduino/DSFamily/wiki/ScanForDevices()).
 
 ***
 

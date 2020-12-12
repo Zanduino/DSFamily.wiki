@@ -1,5 +1,6 @@
-# DS-Family library<br>[![Build Status](https://travis-ci.org/SV-Zanshin/DSFamily.svg?branch=master)](https://travis-ci.org/SV-Zanshin/DSFamily) [![DOI](https://www.zenodo.org/badge/75320780.svg)](https://www.zenodo.org/badge/latestdoi/75320780) [![arduino-library-badge](https://www.ardu-badge.com/badge/DSFamily.svg?)](https://www.ardu-badge.com/DSFamily)  [![Doxygen](https://github.com/SV-Zanshin/BME680/blob/master/Images/Doxygen-complete.svg)](https://sv-zanshin.github.io/BME680/html/index.html)
-<img src="https://github.com/SV-Zanshin/DSFamily/blob/master/Images/DS18B20.jpg" width="175" align="right"/> *Arduino* library for using any/all of the "DS" family of [Maxim Integrated 1-Wire](https://www.maximintegrated.com/en/products/digital/one-wire.html) thermometers.  This library is specifically geared towards installations with several devices, particularly where the number of
+# DS-Family library<br>
+
+<img src="https://github.com/Zanduino/DSFamily/blob/master/Images/DS18B20.jpg" width="175" align="right"/> *Arduino* library for using any/all of the "DS" family of [Maxim Integrated 1-Wire](https://www.maximintegrated.com/en/products/digital/one-wire.html) thermometers.  This library is specifically geared towards installations with several devices, particularly where the number of
 attached devices is not known at design time. Each 1-Wire device has a unique 8 Byte ROM code which is used to address the device, so keeping 16 device addresses in memory can use a significant amount of available
 RAM. This library uses the available Atmel EEPROM memory to store the 8-Byte addresses and reference to the devices is done via an integer index rather than device number.
 
@@ -45,8 +46,6 @@ The DS-Family of devices have either fixed or variable levels of precision, rang
 The library can enhance the accuracy of readings with multiple devices by using the 2 user bytes to store measurement offset values. The calibration process assumes that all the thermometers are at the same temperature (there are various methods of doing this, for instance putting all the thermometers in sealed baggie inside a sealed plastic container for a long period of time and then measuring) and computes the mean temperature of all devices and then applies a positive or negative offset to each thermometer in order to achieve a common reading. Standard deviation of measurements is significantly improved when using calibrated thermometers.
 
 ## 1-Wire Library
-The Maxim DS-Family of thermometers use the 1-Wire microLAN protocol. There is an excellent library for 1-Wire, written by Paul Stoffregen and located at http://www.pjrc.com/teensy/td_libs_OneWire.html. 
-There is also an informative page at http://playground.arduino.cc/Learning/OneWire describing how to use the library. As there are parts of the code that are unnecessary for this DS implementation and 
+The Maxim DS-Family of thermometers use the 1-Wire microLAN protocol. There is an excellent library for 1-Wire, written by Paul Stoffregen and located at http://www.pjrc.com/teensy/td_libs_OneWire.html.
+There is also an informative page at http://playground.arduino.cc/Learning/OneWire describing how to use the library. As there are parts of the code that are unnecessary for this DS implementation and
 to make this library useable without having to download other libraries or components, the code from version 2.0 (extracted 2016-11-23), has been included.
-
-

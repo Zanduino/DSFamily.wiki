@@ -1,6 +1,6 @@
 ## GetDeviceCalibration(deviceNumber)
 
-If the _deviceNumber_ DS-Family thermometer has been calibrated by using the [Calibrate()](https://github.com/SV-Zanshin/DSFamily/wiki/Calibrate()) function or explicitly set using the [SetDeviceCalibration()](https://github.com/SV-Zanshin/DSFamily/wiki/SetDeviceCalibration()) function then a call to this function will return a signed 8-bit integer representing the number 0.0625°C units of offset that are applied to temperature readings using [ReadDeviceTemp()](https://github.com/SV-Zanshin/DSFamily/wiki/ReadDeviceTemp()).
+If the _deviceNumber_ DS-Family thermometer has been calibrated by using the [Calibrate()](https://github.com/Zanduino/DSFamily/wiki/Calibrate()) function or explicitly set using the [SetDeviceCalibration()](https://github.com/Zanduino/DSFamily/wiki/SetDeviceCalibration()) function then a call to this function will return a signed 8-bit integer representing the number 0.0625°C units of offset that are applied to temperature readings using [ReadDeviceTemp()](https://github.com/Zanduino/DSFamily/wiki/ReadDeviceTemp()).
 
 A value of 0 is returned if the device is not calibrated.
 
